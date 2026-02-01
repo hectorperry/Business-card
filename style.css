@@ -1,0 +1,53 @@
+
+body {
+    margin: 20px;
+    font-family: Verdana, 'Geneva', Tahoma, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+    height: auto;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #15616d;
+    color: #000000;
+    border-bottom: 10px solid #d69c15;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.8s ease-out;
+    transition: all 0.3s ease;
+}
+.border-blue {
+    border: 1px dotted blue;
+}
+
+/* ADDED HOVER EFFECTS */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover .avatar {
+    transform: scale(1.05);
+}
+
+/* ADDED SIMPLE ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
